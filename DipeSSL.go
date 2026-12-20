@@ -361,25 +361,3 @@ func main() {
 	io.WriteString(os.Stdout, "EXECUTE\n!")
 	io.WriteString(os.Stdout, name)
 }
-
-/*
- * 1.update for RootCA self-signeg - execute
- * 2.hex key -> lenght hex key - execute
- * 3.sha256 .crt and .key ( DONT execute but we need create .sha256 file and flag -sha256) - execute
- * 4.-pc and -p╨╗ not required field use GETDIR and standart name certificate.crt and key.key - execute
- * 5.time write - execute
- * 6. fix CH appened in SANs - execute
- * 7. swap KeyUsage: x509.KeyUsageDigitalSignature | x509.KeyUsageKeyEncipherment on KeyUsage: x509.KeyUsageDigitalSignature - execute
- * 8.create server.go for test sert - execute
- * 9.tests file for linux and windows - execute
- * 10. C,L,OU,ST using in generate server - execute
- * 11. C,ST,L,OU,O - not required flag - execute
- */
-
-/* test
- *go run DipeSSL.go -cn domain.net -san domains.net,api.domain.net,goto.net -c US -day 180 -ecdsa P-256 -l California -o DomikaNet -ou "DomikaNet LLC."  -s california
- */
-
-/*test for windwos
- *powershell -ExecutionPolicy Bypass -File .\test.ps1
- */
