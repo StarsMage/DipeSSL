@@ -142,5 +142,4 @@ go run . \
 
 ## License
 
-[MIT License © 2026](LICENSE)
-````
+![MIT License © 2026](LICENSE)
